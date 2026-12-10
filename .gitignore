@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+output/
+entry.txt
+.DS_Store
